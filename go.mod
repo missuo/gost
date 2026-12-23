@@ -175,4 +175,4 @@ require (
 
 replace github.com/quic-go/quic-go => github.com/apernet/quic-go v0.63.1-0.20261004002722-3e251ad70ec5
 
-replace github.com/go-gost/x => github.com/missuo/x v0.15.4-0.20261223055309-c8cf892dfee7
+replace github.com/go-gost/x => github.com/missuo/x v0.15.4-0.20261223064551-5b5dbdd6447f
